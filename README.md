@@ -1,0 +1,1 @@
+# ESP32-AI-Speech-to-Text-Using-Google-Gemini-AI
